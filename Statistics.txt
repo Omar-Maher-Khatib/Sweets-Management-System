@@ -1,0 +1,5 @@
+Total Products Sold: 1,250
+Total Revenue Generated: $18,750.00
+Number of Products in Inventory: 320
+Best-Selling Product: Chocolate Cake
+Total Number of Suppliers: 15

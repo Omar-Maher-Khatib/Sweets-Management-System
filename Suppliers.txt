@@ -1,0 +1,23 @@
+Supplier,Pass,Email,City
+Ali,3,qqqq,Jenin
+Osaid,3333,qqqq,Jenin
+Ahmad,pass123,ahmed@example.com,Jerusalem
+SweetDelight,sweetpass,sweet@example.com,Gaza
+BakeryHub,hub123,bakery@example.com,Ramallah
+FreshBakes,fresh2024,freshbakes@example.com,Hebe
+SugarLand,sugar789,sugarland@example.com,Nablus
+DelightFoods,delight123,delight@example.com,Jenin
+CakeFactory,factory321,cakefactory@example.com,Bethlehem
+PastryWorld,world456,pastryworld@example.com,Tulkarm
+YummyTreats,yummy789,yummytreats@example.com,Khan Younis
+FlavorTown,flavor123,flavortown@example.com,Hebron
+SweetNothings,nothing2024,sweetnothings@example.com,Rafah
+BakeHouse,house456,bakehouse@example.com,Qalqilya
+DessertDelight,dessert123,dessertdelight@example.com,Jericho
+GoldenBakes,golden2024,goldenbakes@example.com,Beit Jala
+FrostedTreats,frosted321,frostedtreats@example.com,Beit Sahour
+CandyCorner,candy456,candycorner@example.com,Salfit
+HeavenlySweets,heaven123,heavenlysweets@example.com,Jabalia
+SugarRush,rush2024,sugarrush@example.com,Al-Bireh
+DreamyDesserts,dreamy789,dreamydesserts@example.com,Deir al-Balah
+SweetEmpire,empire456,sweetempire@example.com,Halhul

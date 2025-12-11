@@ -1,0 +1,10 @@
+Sweet Name: Brownie, 300 pieces, 750$
+Sweet Name: Cupcake, 400 pieces, 800$
+Sweet Name: Muffin, 350 pieces, 700$
+Sweet Name: Cheesecake, 200 pieces, 1200$
+Sweet Name: Donut, 500 pieces, 600$
+Sweet Name: Macaron, 250 pieces, 1500$
+Sweet Name: Tiramisu, 150 pieces, 1300$
+Sweet Name: Pudding, 450 pieces, 550$
+Sweet Name: Éclair, 300 pieces, 900$
+Sweet Name: Tart, 350 pieces, 850$

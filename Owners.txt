@@ -1,0 +1,23 @@
+Owner,Pass,Email,City
+Ali,3,alii@@,Jenin
+Ahmad,q,w,Jerusalem
+Omar,ompass123,omar@example.com,Jerusalem
+Hanan,hananpass,hanan@example.com,Gaza
+Majed,majed321,majed@example.com,Ramallah
+Yasmin,yasmin789,yasmin@example.com,Hebe
+Samir,samir2024,samir@example.com,Nablus
+Layla,layla456,layla@example.com,Jenin
+Ziad,ziad789,ziad@example.com,Bethlehem
+Noor,noor123,noor@example.com,Tulkarm
+Ahmad,ahmad321,ahmad@example.com,Khan Younis
+Rania,rania2024,rania@example.com,Hebron
+Khaled,khaled789,khaled@example.com,Rafah
+Rana,ranapass,rana@example.com,Qalqilya
+Mahmoud,mahmoud456,mahmoud@example.com,Jericho
+Dina,dina123,dina@example.com,Beit Jala
+Fadi,fadi321,fadi@example.com,Beit Sahour
+Marwa,marwa456,marwa@example.com,Salfit
+Basel,basel123,basel@example.com,Jabalia
+Amani,amani2024,amani@example.com,Al-Bireh
+Nabil,nabilpass,nabil@example.com,Deir al-Balah
+Salma,salma789,salma@example.com,Halhul

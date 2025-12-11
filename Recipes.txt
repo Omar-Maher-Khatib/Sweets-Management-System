@@ -1,0 +1,13 @@
+Omar,Chocolate Chip Cookies,yes,Mix butter, sugar, eggs, and vanilla. Add flour, baking soda, and salt. Stir in chocolate chips. Bake at 350°F for 10-12 minutes.
+Ali,Classic Brownies,No,Melt butter and chocolate. Mix in sugar, eggs, and vanilla. Add flour, cocoa powder, and salt. Bake at 350°F for 25-30 minutes.
+Ameed,Vanilla Cupcakes,yes,Cream butter and sugar. Add eggs and vanilla. Mix in flour, baking powder, and milk. Bake at 350°F for 18-20 minutes.
+Samia,Lemon Bars,yes,Mix flour, butter, and sugar for the crust. Bake at 350°F for 15 minutes. Combine eggs, sugar, lemon juice, and flour for the filling. Pour over crust and bake for 20 minutes.
+Marah,Peanut Butter Cookies,Yes,Mix peanut butter, sugar, and eggs. Shape into balls, press with a fork. Bake at 350°F for 10-12 minutes.
+Khaled,Banana Bread,yes,Mix mashed bananas, butter, sugar, eggs, and vanilla. Add flour, baking soda, and salt. Bake at 350°F for 60 minutes.
+Tasneem,Apple Pie,yes,Prepare pie crust. Mix sliced apples with sugar, flour, cinnamon, and lemon juice. Fill the crust and bake at 375°F for 50 minutes.
+Raed,Cheesecake,No,Mix cream cheese, sugar, eggs, and vanilla. Pour over a graham cracker crust. Bake at 325°F for 45 minutes. Cool and refrigerate.
+Saed,Chocolate Fudge,No,Melt chocolate chips with condensed milk and butter. Stir until smooth. Pour into a pan and cool in the refrigerator.
+falah,Carrot Cake,yes,Mix grated carrots, sugar, oil, eggs, and vanilla. Add flour, baking soda, cinnamon, and nutmeg. Bake at 350°F for 35-40 minutes.
+User,White Cupcake,false,Cream butter and sugar. Add eggs and vanilla. Mix in flour, baking powder, and milk. Bake at 350°F for 18-20 minutes.Cream butter and sugar. Add eggs and vanilla. Mix in flour, baking powder, and milk. Bake at 350°F for 18-20 minutes.
+omar,Cake4,false,nothing
+Thana',test,true,aa

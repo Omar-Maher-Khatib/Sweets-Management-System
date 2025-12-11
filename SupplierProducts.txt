@@ -1,0 +1,65 @@
+SupplierName,Product,Price,isAllergic,Count
+Mohammed,5as,100,true,9
+Saed,mm,100,false,5
+Ali,CheaseCake,200,true,44
+Ali,CupCake,100,true,300
+Ali,Icecream,200,true,44
+Ali,CheaseCake2,200,true,44
+Ahmad,Chocolate, 150, false, 7
+Ahmad,Brownie, 200, true, 12
+Ahmad,Caramel, 180, false, 8
+SweetDelight,mm, 100, false, 5
+SweetDelight,CheaseCake, 200, true, 44
+SweetDelight,CupCake, 100, true, 300
+BakeryHub,Icecream, 200, true, 44
+BakeryHub,CheaseCake2, 200, true, 44
+BakeryHub,Moka, 200, true, 44
+FreshBakes,icecream, 100, true, 5
+SugarLand,Chocolate, 150, false, 7
+SugarLand,Brownie, 200, true, 12
+SugarLand,Caramel, 180, false, 8
+DelightFoods,StrawberryCake, 250, true, 15
+DelightFoods,LemonPie, 120, false, 6
+DelightFoods,Vanilla, 90, true, 3
+CakeFactory,RedVelvet, 220, false, 11
+CakeFactory,BlackForest, 300, true, 22
+CakeFactory,PeanutButter, 140, false, 5
+PastryWorld,BlueberryMuffin, 160, true, 9
+PastryWorld,CheaseCake, 200, true, 44
+PastryWorld,CupCake, 100, true, 300
+YummyTreats,Icecream, 200, true, 44
+YummyTreats,CheaseCake2, 200, true, 44
+YummyTreats,Moka, 200, true, 44
+FlavorTown,icecream, 100, true, 5
+FlavorTown,ameed, 120, true, null
+FlavorTown,donuts, 20.00, true, 3
+SweetNothings,Chocolate, 150, false, 7
+SweetNothings,Brownie, 200, true, 12
+SweetNothings,Caramel, 180, false, 8
+BakeHouse,StrawberryCake, 250, true, 15
+BakeHouse,LemonPie, 120, false, 6
+BakeHouse,Vanilla, 90, true, 3
+DessertDelight,RedVelvet, 220, false, 11
+DessertDelight,BlackForest, 300, true, 22
+DessertDelight,PeanutButter, 140, false, 5
+GoldenBakes,BlueberryMuffin, 160, true, 9
+GoldenBakes,CheaseCake, 200, true, 44
+GoldenBakes,CupCake, 100, true, 300
+FrostedTreats,Icecream, 200, true, 44
+FrostedTreats,CheaseCake2, 200, true, 44
+FrostedTreats,Moka, 200, true, 44
+CandyCorner,icecream, 100, true, 5
+CandyCorner,ameed, 120, true, null
+CandyCorner,donuts, 20.00, true, 3
+HeavenlySweets,Chocolate, 150, false, 7
+HeavenlySweets,Brownie, 200, true, 12
+HeavenlySweets,Caramel, 180, false, 8
+SugarRush,StrawberryCake, 250, true, 15
+SugarRush,LemonPie, 120, false, 6
+SugarRush,Vanilla, 90, true, 3
+DreamyDesserts,RedVelvet, 220, false, 11
+DreamyDesserts,BlackForest, 300, true, 22
+DreamyDesserts,PeanutButter, 140, false, 5
+SweetEmpire,BlueberryMuffin, 160, true, 9
+SweetEmpire,CheaseCake, 200, true, 44
+SweetEmpire,CupCake, 100, true, 300

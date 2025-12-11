@@ -1,0 +1,5 @@
+User,Pass,omarmaherkhatib2@gmail.com,City
+omar,123,omarmaherkhatib2@gmail.com,qwe
+osaid,123,osaidislam1@gmail.com,qwe
+gais,123,s12115239@stu.najah.edu, Tulkarem
+Thana',1234,thana.m@najah.edu, Nablus
